@@ -1,0 +1,6 @@
+{
+  "name": "LedgerPay",
+  "description": "Production-grade digital wallet and double-entry ledger console in INR with strict idempotency, atomic SQLite concurrency control, real-time reconciliation, and CSV audit exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
